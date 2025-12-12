@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Você me Ama</title>
+
+<style>
+    body {
+        background-color: red;
+    }
+    .painel {
+        width: 500px;
+        height: 500px;
+        background-color: white;
+        border: 2px solid rgb(0, 0, 0);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 50px auto;
+        font-family: 'Franklin Gothic', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+        padding-top: 50px;
+        position: relative;
+    }
+    .buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        position: relative;
+    }
+    #Sim {
+       padding: 10px; 
+       height: 40px;
+       width: 60px;
+       background-color: red;
+       border: 1px solid white;
+       border-radius: 10px;
+       color: white;
+       cursor: pointer;
+    }
+    #Nao {
+       padding: 10px; 
+       height: 40px;
+       width: 60px;
+       background-color: red;
+       border-radius: 10px;
+       border: 1px solid white;
+       color: white;
+       cursor: pointer;
+       position: relative;
+    }
+</style>
+
+</head>
+<body>
+
+    <div class="painel">
+        <h1> Você me Ama?</h1>        
+        <div class="buttons">
+            <button id="Sim"> Sim!</button>
+            <button id="Nao"> Não!</button>
+        </div>
+        <img src="https://64.media.tumblr.com/39928cb2f481eb4a7bbc82d569de04af/tumblr_n7c4wrOZLR1tb73joo1_400.gif" alt="">
+
+
+    </div>
+    
+<script>
+document.getElementById('Nao').addEventListener('mouseover', function() {
+    var painel = document.querySelector('.painel');
+    var painelRect = painel.getBoundingClientRect();
+    var button = this;
+    var newLeft = Math.random() * (painelRect.width - button.offsetWidth);
+    var newTop = Math.random() * (painelRect.height - button.offsetHeight);
+    button.style.position = 'absolute';
+    button.style.left = newLeft + 'px';
+    button.style.top = newTop + 'px';
+});
+
+document.getElementById('Sim').addEventListener('click', function() {
+    window.open('https://www.youtube.com/watch?v=aR-V1qi_W_M&list=RDaR-V1qi_W_M&start_radio=1');
+});
+</script>
+</body>
+</html>
